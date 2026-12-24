@@ -1,2 +1,2 @@
 # smart-teach
-author: GURKAMAL GHUMAN 
+author: GURKAMAL (rimt university )
